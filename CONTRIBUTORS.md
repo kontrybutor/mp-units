@@ -53,6 +53,7 @@ intended.
 - **[alejandro-alvarez-sonarsource](https://github.com/alejandro-alvarez-sonarsource)**
 - **[alex-700](https://github.com/alex-700)**
 - **[alex-tee](https://github.com/alex-tee)**
+- **[alexprabhat99](https://github.com/alexprabhat99)**
 - **[AndreyG](https://github.com/AndreyG)**
 - **[aostrowski](https://github.com/aostrowski)**
 - **[Asimmirzac](https://github.com/Asimmirzac)**
@@ -103,13 +104,12 @@ intended.
 - **[soheilnasr625](https://github.com/soheilnasr625)**
 - **[surfingtheinanimatesenses](https://github.com/surfingtheinanimatesenses)**
 - **[TheCoconutChef](https://github.com/TheCoconutChef)**
-- **[TheNinoDev](https://github.com/TheNinoDev)**
 - **[tobylorenz](https://github.com/tobylorenz)**
 - **[Twon](https://github.com/Twon)**
 - **[uilianries](https://github.com/uilianries)**
 - **[yasamoka](https://github.com/yasamoka)**
 
-_59 people, last updated 2026-12-10._
+_59 people, last updated 2026-12-15._
 
 <!-- CONTRIBUTORS_END -->
 
