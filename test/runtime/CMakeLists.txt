@@ -22,6 +22,11 @@
 
 find_package(Catch2 3 REQUIRED)
 
+if(MP_UNITS_DEV_COVERAGE)
+    add_compile_options(-fprofile-instr-generate -fcoverage-mapping)
+    add_link_options(-fprofile-instr-generate)
+endif()
+
 add_executable(
     unit_tests_runtime
     atomic_test.cpp
