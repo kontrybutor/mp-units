@@ -161,7 +161,8 @@ template<typename CharT, std::output_iterator<CharT> Out>
     if (negative_power) *out++ = static_cast<CharT>('-');
     *out++ = static_cast<CharT>('(');
     out = detail::copy_digits<CharT>(static_cast<std::uintmax_t>(num), out);
-    *out++ = static_cast<CharT>('/');
+    constexpr char fraction_separator = '/';
+    *out++ = static_cast<CharT>(fraction_separator);
     out = detail::copy_digits<CharT>(static_cast<std::uintmax_t>(den), out);
     *out++ = static_cast<CharT>(')');
     return out;
